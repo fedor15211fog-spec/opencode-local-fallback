@@ -1,0 +1,31 @@
+{
+  "name": "opencode-local-fallback",
+  "version": "1.1.0",
+  "description": "OpenCode plugin that continues a session on a local model when the cloud quota runs out, with a streaming tool-call shim.",
+  "license": "MIT",
+  "private": false,
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "local-llm",
+    "lm-studio",
+    "ollama",
+    "qwen",
+    "tool-calls"
+  ],
+  "files": [
+    "plugins",
+    "types",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "opencode.example.json"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
